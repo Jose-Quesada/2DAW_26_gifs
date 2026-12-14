@@ -6,4 +6,4 @@ import { Component } from '@angular/core';
   styleUrl: './trending-page.css',
   templateUrl: './trending-page.html',
 })
-export class TrendingPage {}
+export default class TrendingPage {}
