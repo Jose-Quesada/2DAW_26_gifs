@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { RouterLink, RouterLinkActive } from '@angular/router';
 
 
 interface MenuOption {
@@ -9,7 +9,7 @@ interface MenuOption {
   route: string;
 }
 @Component({
-  imports: [RouterLink],
+  imports: [RouterLink, RouterLinkActive],
   selector: 'gifs-side-menu-options',
   styleUrl: './side-menu-options.css',
   templateUrl: './side-menu-options.html',
